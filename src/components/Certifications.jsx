@@ -1,3 +1,5 @@
+import { FaPython } from "react-icons/fa";
+
 const certifications = [
   {
     icon: "☁️",
@@ -15,7 +17,7 @@ const certifications = [
     issuer: "Databricks",
   },
   {
-    icon: "🐍",
+    icon: <FaPython className="text-5xl text-blue-500" />,
     title: "IBM Machine Learning with Python",
     issuer: "IBM",
   },
@@ -57,7 +59,7 @@ const Certifications = ({ darkMode }) => {
                   : "bg-white border-gray-200 shadow-lg"
               }`}
             >
-              <div className="text-5xl mb-6">
+              <div className="mb-6 flex items-center justify-center h-14">
                 {cert.icon}
               </div>
 
@@ -90,4 +92,3 @@ const Certifications = ({ darkMode }) => {
 };
 
 export default Certifications;
-
